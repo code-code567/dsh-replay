@@ -1,0 +1,12 @@
+# local DSH / test artifacts
+/node_modules/
+/plugin/node_modules/
+/.replay-tmp/
+/turn-continue-test.txt
+/dist/
+*.tgz
+*.log
+.DS_Store
+
+# internal requirements, implementation log and screenshots stay local
+/docs/

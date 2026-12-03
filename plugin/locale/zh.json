@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "回放",
+    "description": "以流程图查看一次对话轨迹并按保存的历史回放：不请求模型、不执行工具、不修改文件。",
+    "detail": "docs/DETAIL.md"
+  }
+}

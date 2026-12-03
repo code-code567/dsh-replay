@@ -1,0 +1,59 @@
+{
+  "name": "dsh-replay",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Trace replay for DeepSeek Harness: a turn-aware flow graph with zero-side-effect playback of a conversation's recorded history.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "replay-projection.js",
+    "runs.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test/replay-projection.test.mjs && node test/client-render.test.mjs && node test/replay-titles.test.mjs && node test/runs.test.mjs && node test/runs-adopt.test.mjs && node test/runs-flow.test.mjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "replay",
+    "trace",
+    "agent",
+    "sandbox"
+  ],
+  "author": "JinyuLiu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/code-code567/dsh-replay.git"
+  },
+  "homepage": "https://github.com/code-code567/dsh-replay#readme",
+  "bugs": {
+    "url": "https://github.com/code-code567/dsh-replay/issues"
+  }
+}

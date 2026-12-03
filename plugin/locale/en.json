@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Replay",
+    "description": "Turn-aware flow graph of a conversation trace with zero-side-effect playback: no model request, no tool execution, no file change.",
+    "detail": "docs/DETAIL.md"
+  }
+}
