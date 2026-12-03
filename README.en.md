@@ -6,9 +6,7 @@ A trace replay and sandboxed continuation plugin for **DeepSeek Harness (DSH)**.
 
 It turns one conversation into a readable canvas: your input → agent phases → final answer, with a step-level drill-down, file-change annotations, zero-side-effect playback, and the ability to fork a conversation from a chosen step into an isolated sandbox and continue it for real.
 
-![Phase overview](assets/screenshot-overview.png)
-
-![Step details and continuation](assets/screenshot-detail.png)
+![Replay view](assets/screenshot.png)
 
 ## Features
 
@@ -110,7 +108,7 @@ plugin/                 DSH bundle
   locale/               plugin manager metadata (zh/en)
   docs/DETAIL.md        user guide
   test/                 Node tests
-assets/                 README screenshots
+assets/                 README screenshot
 README.md               Chinese README
 README.en.md            this file
 LICENSE

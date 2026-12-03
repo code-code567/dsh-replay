@@ -6,9 +6,7 @@
 
 它把一次对话画成一张可读的画布：你的输入 → agent 阶段 → 最终答复；支持步骤级下钻、文件改动标注、零副作用的回放，以及从某个步骤 fork 到隔离沙盒后真实续跑。
 
-![阶段总览](assets/screenshot-overview.png)
-
-![步骤细节与续跑](assets/screenshot-detail.png)
+![回放界面](assets/screenshot.png)
 
 ## 功能
 
